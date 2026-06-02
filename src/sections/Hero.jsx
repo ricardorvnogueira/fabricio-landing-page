@@ -17,7 +17,7 @@ const Hero = () => {
           <Reveal>
             <span className="eyebrow">
               <span className="h-1.5 w-1.5 rounded-full bg-azure-500" />
-              {profile.credential} · {profile.title}
+              {profile.credential} · Certificação ANBIMA
             </span>
           </Reveal>
 
@@ -30,8 +30,8 @@ const Hero = () => {
           <Reveal delay={160}>
             <p className="mt-7 max-w-xl text-[17px] leading-relaxed text-slatey">
               Olá, sou{' '}
-              <span className="font-semibold text-ink">{profile.name}</span> —{' '}
-              {profile.role.toLowerCase()}. {profile.intro}
+              <span className="font-semibold text-ink">{profile.name}</span>.{' '}
+              {profile.intro}
             </p>
           </Reveal>
 
@@ -155,27 +155,6 @@ const Hero = () => {
                   Education Stars
                 </span>
               </div>
-            </div>
-
-            {/* Badges flutuantes */}
-            <div className="absolute -left-5 top-8 hidden animate-floaty rounded-2xl border border-sky-line bg-white px-4 py-3 shadow-soft sm:block">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-azure-600">
-                ANBIMA
-              </p>
-              <p className="font-display text-lg font-semibold tracking-tightest text-ink">
-                CEA
-              </p>
-            </div>
-            <div
-              className="absolute -right-4 bottom-10 hidden animate-floaty rounded-2xl border border-sky-line bg-white px-4 py-3 shadow-soft sm:block"
-              style={{ animationDelay: '1.2s' }}
-            >
-              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-azure-600">
-                ANBIMA
-              </p>
-              <p className="font-display text-lg font-semibold tracking-tightest text-ink">
-                CPA-10
-              </p>
             </div>
           </div>
         </Reveal>

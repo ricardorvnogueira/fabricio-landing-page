@@ -13,15 +13,15 @@ const Contact = () => {
             <div className="relative mx-auto max-w-2xl">
               <span className="inline-flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-[0.22em] text-sky-mid">
                 <span className="h-1.5 w-1.5 rounded-full bg-white" />
-                Vamos conversar
+                Contato
               </span>
               <h2 className="mt-5 font-display text-[36px] font-semibold leading-tight tracking-tightest sm:text-[52px]">
-                Vamos nos conectar?
+                Entre em contato
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-[17px] leading-relaxed text-sky-mid/90">
-                Estou aberto a novas oportunidades, conversas e parcerias na área
-                de finanças e investimentos. Será um prazer trocar uma ideia —
-                me chame pelos canais abaixo.
+                Disponível para novas oportunidades e parcerias na área de
+                finanças e investimentos. Utilize os canais abaixo para entrar
+                em contato.
               </p>
 
               <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
