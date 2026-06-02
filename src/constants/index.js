@@ -7,8 +7,10 @@ export const profile = {
   role: 'Estudante de Economia · Ibmec',
   location: 'Brasília, Distrito Federal — Brasil',
   tagline: 'Transformando números em decisões financeiras inteligentes.',
+  objective:
+    'Construir uma carreira sólida em finanças, unindo técnica analítica, ética e visão de longo prazo para transformar dados em decisões inteligentes.',
   intro:
-    'Entusiasta de finanças, matemática financeira e planejamento financeiro. Certificado pela ANBIMA como Especialista em Investimentos (CEA), atuo na recomendação e estruturação de produtos de investimento e na assessoria personalizada a clientes.',
+    'Entusiasta de finanças, matemática financeira e planejamento financeiro. Certificado pela ANBIMA como Especialista em Investimentos (CEA), atuo com análise e estruturação de produtos de investimento e assessoria personalizada a clientes.',
   email: 'caummfafa10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/fabr%C3%ADcio-camargo-cea-b76131368/',
 }

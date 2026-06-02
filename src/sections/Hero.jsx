@@ -80,7 +80,7 @@ const Hero = () => {
               <div className="flex items-center justify-between">
                 <Monogram size={56} />
                 <span className="rounded-full border border-sky-line bg-sky-soft px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-azure-700">
-                  Portfólio
+                  Currículo
                 </span>
               </div>
 

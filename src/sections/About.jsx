@@ -33,7 +33,7 @@ const About = () => {
             </p>
 
             <blockquote className="rounded-2xl border-l-4 border-azure-600 bg-white px-7 py-6 font-display text-[22px] font-medium leading-snug tracking-tightest text-ink shadow-soft sm:text-[26px]">
-              “{profile.tagline}”
+              “{profile.objective}”
             </blockquote>
 
             <p>

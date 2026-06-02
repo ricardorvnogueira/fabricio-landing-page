@@ -16,12 +16,12 @@ const Contact = () => {
                 Vamos conversar
               </span>
               <h2 className="mt-5 font-display text-[36px] font-semibold leading-tight tracking-tightest sm:text-[52px]">
-                Pronto para construir seu futuro financeiro?
+                Vamos nos conectar?
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-[17px] leading-relaxed text-sky-mid/90">
-                Vamos conversar sobre seus objetivos, perfil de investidor e as
-                melhores estratégias para fazer seu patrimônio crescer com
-                segurança.
+                Estou aberto a novas oportunidades, conversas e parcerias na área
+                de finanças e investimentos. Será um prazer trocar uma ideia —
+                me chame pelos canais abaixo.
               </p>
 
               <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
