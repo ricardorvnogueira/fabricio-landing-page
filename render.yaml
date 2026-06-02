@@ -1,0 +1,21 @@
+# Blueprint do Render — Static Site (Vite + React)
+# Importe este repositório em https://dashboard.render.com (New > Blueprint)
+# ou configure manualmente como "Static Site" com os valores abaixo.
+services:
+  - type: web
+    name: fabricio-camargo-portfolio
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: true
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
