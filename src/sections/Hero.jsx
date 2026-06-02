@@ -156,6 +156,27 @@ const Hero = () => {
                 </span>
               </div>
             </div>
+
+            {/* Selos flutuantes — fora das bordas do card, sem sobrepor conteúdo */}
+            <div className="absolute -left-8 -top-8 hidden animate-floaty rounded-2xl border border-sky-line bg-white px-4 py-3 shadow-soft sm:block">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-azure-600">
+                ANBIMA
+              </p>
+              <p className="font-display text-lg font-semibold tracking-tightest text-ink">
+                CEA
+              </p>
+            </div>
+            <div
+              className="absolute -right-7 top-2/3 hidden animate-floaty rounded-2xl border border-sky-line bg-white px-4 py-3 shadow-soft sm:block"
+              style={{ animationDelay: '1.2s' }}
+            >
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-azure-600">
+                ANBIMA
+              </p>
+              <p className="font-display text-lg font-semibold tracking-tightest text-ink">
+                CPA-10
+              </p>
+            </div>
           </div>
         </Reveal>
       </div>
